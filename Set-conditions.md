@@ -1,0 +1,1 @@
+A feature of dripline is that endpoints will respond to broadcast.set_condition
